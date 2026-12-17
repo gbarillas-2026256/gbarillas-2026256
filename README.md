@@ -53,9 +53,6 @@
   <a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
   </a>
-  <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40" />
-  </a>
   <a href="https://maven.apache.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" alt="Maven" width="40" height="40" />
   </a>
@@ -70,16 +67,22 @@
 ![Testing](https://img.shields.io/badge/JUnit_5_%26_Mockito-Automated_Tests-B45309?style=flat-square&labelColor=0B0C0E)
 ![Empaquetado](https://img.shields.io/badge/Apache_POI_%7C_ZXing_%7C_WiX_MSI-Tooling-FF6A13?style=flat-square&labelColor=0B0C0E)
 
-#### En formación y próxima implementación Web / Cloud / IA
+#### En construcción y formación (Web · Cloud · IA)
 <p align="left">
   <a href="https://react.dev/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40" />
   </a>
-  <a href="https://spring.io/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" height="40" />
+  <a href="https://vite.dev/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" width="40" height="40" />
   </a>
-  <a href="https://www.php.net/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40" />
+  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="40" height="40" />
+  </a>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" />
+  </a>
+  <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40" />
   </a>
 </p>
 
@@ -98,9 +101,10 @@
 
 | Proyecto | Stack Principal | Ingeniería, Seguridad y Evidencia Verificable | Acceso |
 | :--- | :--- | :--- | :--- |
-| **Cine Kinal — Sistema de Administración Cinematográfica** | `Java 21` · `JavaFX 21` · `JDBC` · `MySQL 8.0/8.4` · `ZXing` · `JUnit 5` · `Mockito` | Arquitectura por capas (`17` controladores FXML, `11` repositorios JDBC, `6` servicios, `12` tablas y `31` procedimientos almacenados). Boletos con código QR, corte de caja, jerarquía de solicitudes y **`73` pruebas unitarias (`0` fallos)** + `14` verificaciones SQL. | [Ver código](https://github.com/gbarillas-2026256/Aplicacion-Cine-Kinal-GusBari2026256) |
 | **Inventario RRHH — Congreso de la República** *(300 h)* | `Java 21` · `JavaFX 21` · `HikariCP` · `BCrypt` · `Apache POI` · `MySQL 8.4 LTS` · `WiX 3.14` | `25` tablas, `62` procedimientos almacenados, `38` triggers de inmutabilidad, conexión TLS (`VERIFY_CA`), integridad SHA-256 en comprobantes, modo `TESTER` enmascarado, **`83` pruebas unitarias + `3` de integración** e instalador MSI nativo. *(Edición pública sanitizada).* | [Ver código](https://github.com/gbarillas-2026256/Inventario-RRHH-Portfolio) |
-| **CV Web Interactivo + 11 Certificaciones** | `HTML5` · `CSS3` · `JavaScript` · `PDF Vectorial ATS` | Arquitectura dual ES/EN de 1 página Carta con enlaces clicables, menú Gmail/WhatsApp prellenado, fondo arquitectónico de Fundación Kinal, desglose interactivo de `11` diplomas y asistente Bakugan Drago. | [Abrir CV](https://gbarillas-2026256.github.io/cv/) |
+| **Cine Kinal — Sistema de Administración Cinematográfica** | `Java 21` · `JavaFX 21` · `JDBC` · `MySQL 8.0/8.4` · `ZXing` · `JUnit 5` · `Mockito` | Arquitectura por capas (`17` pantallas / `21` controladores FXML, `11` repositorios JDBC, `6` servicios, `12` tablas y `31` procedimientos almacenados). Boletos con código QR, corte de caja, jerarquía de solicitudes y **`73` pruebas unitarias (`0` fallos)** + `14` verificaciones SQL. | [Ver código](https://github.com/gbarillas-2026256/Aplicacion-Cine-Kinal-GusBari2026256) |
+| **Galería Chaos — Galería Virtual Web** *(En progreso)* | `React 18` · `Vite 6` · `Tailwind CSS` · `Python` · `FastAPI` · `SQLAlchemy` · `JWT` | SPA bilingüe ES/EN con filtros y búsqueda, respaldada por una API REST en FastAPI con autenticación JWT, migraciones Alembic, moderación de obras y **`35` pruebas en `pytest`**. | [Ver código](https://github.com/gbarillas-2026256/Galeria-virtual-gb206256) |
+| **CV Web Interactivo + Verificación de Certificados** | `HTML5` · `CSS3` · `JavaScript` · `PDF Vectorial ATS` | CV bilingüe ES/EN de 1 página Carta con enfoques por rol (General, Backend, Soporte TI), enlaces directos de contacto y panel verificable de credenciales técnicas. | [Abrir CV](https://gbarillas-2026256.github.io/cv/) |
 
 ---
 
@@ -110,7 +114,7 @@
 - **Taller de RAG (AI Engineering)** — *Commit Academy* (`Nov 2026`) · [Verificar (`cert__RGb15C3xR`)](https://www.commitacademy.io/app/verify-certificate/cert__RGb15C3xR)
 - **Fundamentos de AWS: Cloud, Serverless y Operación** — *Commit Academy* (`Sep 2026`) · [Verificar (`cert__C6sGRdOEM`)](https://www.commitacademy.io/app/verify-certificate/cert__C6sGRdOEM)
 - **Curso Intensivo: IA para Ingenieros** (`4 h`, *Konstruedu*) · [Verificar (`da146118...`)](https://konstruedu.com/certificate/view/da146118-dad8-11f1-b906-02ffd23b0137)
-- **Introducción a la Inteligencia Artificial** (`12 h`, *Platzi*) · [Perfil Platzi](https://platzi.com/@efrainbarillas19/) · *Desarrollo con IA / SEO con IA* (*BIG school*) · *MasterClass IA en Proyectos Energéticos* (*Universidad Galileo IRE*)
+- **Introducción a la Inteligencia Artificial** (`12 h`, *Platzi*) · [Perfil Platzi](https://platzi.com/@efrainbarillas19/) · *Iniciación al Desarrollo con IA* (`4 h`, *MoureDev / BIG school*)
 
 ---
 
