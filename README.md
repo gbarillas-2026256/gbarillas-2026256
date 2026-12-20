@@ -11,7 +11,7 @@
   <a href="https://wa.me/50254503290?text=%C2%A1Hola%20Gustavo!%20Vi%20tu%20perfil%20de%20GitHub%20y%20me%20interesa%20conversar%20contigo%20sobre%20una%20oportunidad.">
     <img src="https://img.shields.io/badge/WhatsApp-+502_5450--3290-15803D?style=for-the-badge&logo=whatsapp&logoColor=39FF6A&labelColor=0B0C0E" alt="WhatsApp" />
   </a>
-  <a href="https://www.linkedin.com/in/gustavo-barillas-76b500438">
+  <a href="https://www.linkedin.com/in/gustavo-barillas-dev">
     <img src="https://img.shields.io/badge/LinkedIn-Gustavo_Barillas-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&labelColor=0B0C0E" alt="LinkedIn" />
   </a>
   <a href="mailto:efrainbarillas19@gmail.com">
