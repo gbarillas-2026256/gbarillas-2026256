@@ -8,7 +8,7 @@
   <a href="https://gustavo-barillas-portafolio.pages.dev/">
     <img src="https://img.shields.io/badge/Portafolio_Web-Live_ES%2FEN-E11D48?style=for-the-badge&logo=cloudflarepages&logoColor=FF6A13&labelColor=0B0C0E" alt="Portafolio Web" />
   </a>
-  <a href="https://cv.efrainbarillas19.workers.dev/">
+  <a href="https://cv-gustavo-barillas.pages.dev/">
     <img src="https://img.shields.io/badge/CV_Interactivo-Web_%26_PDF-FF6A13?style=for-the-badge&logo=readthedocs&logoColor=FF6A13&labelColor=0B0C0E" alt="CV Interactivo" />
   </a>
   <a href="https://wa.me/50254503290?text=%C2%A1Hola%20Gustavo!%20Vi%20tu%20perfil%20de%20GitHub%20y%20me%20interesa%20conversar%20contigo%20sobre%20una%20oportunidad.">
@@ -109,7 +109,7 @@
 | **Solenne.gt — Sitio & Catálogo de Joyería** *(Cliente real, en desarrollo)* | `HTML5/CSS3/JS` · `Vite 8` · `Cloudflare Pages/Worker + D1` · `Supabase` | Sitio comercial multi-página y catálogo en desarrollo con Auth/PostgreSQL/RLS/Storage, verificación OTP SMTP, seguridad CSP/HSTS, GEO y mascota animada *Lumi*. | [Abrir demo](https://solenne-jewery-gt.pages.dev/) |
 | **Galería Chaos — Galería Virtual Web** *(En progreso)* | `React 18` · `Vite 6` · `Tailwind CSS` · `Python` · `FastAPI` · `SQLAlchemy` · `JWT` | SPA bilingüe ES/EN con filtros y búsqueda, respaldada por una API REST en FastAPI con autenticación JWT, migraciones Alembic, moderación de obras y **`61` pruebas en `pytest`**. | [Abrir demo](https://galeria-virtual-gb206256.efrainbarillas19.workers.dev/galeria) · [Código](https://github.com/gbarillas-2026256/Galeria-virtual-gb206256) |
 | **Cine Kinal — Sistema de Administración Cinematográfica** | `Java 21` · `JavaFX 21` · `JDBC` · `MySQL 8.0/8.4` · `ZXing` · `JUnit 5` · `Mockito` | Arquitectura por capas (`17` pantallas / `21` controladores FXML, `11` repositorios JDBC, `6` servicios, `12` tablas y `31` procedimientos almacenados). Boletos con código QR, corte de caja, jerarquía de solicitudes y **`73` pruebas unitarias (`0` fallos)** + `14` verificaciones SQL. | [Ver código](https://github.com/gbarillas-2026256/Aplicacion-Cine-Kinal-GusBari2026256) |
-| **CV Web Interactivo + Verificación de Certificados** | `HTML5` · `CSS3` · `JavaScript` · `PDF Vectorial ATS` | CV bilingüe ES/EN de 1 página Carta con enfoques por rol (General, Backend, Soporte TI), `8` PDFs ATS, enlaces directos de contacto y `12` certificaciones verificables. | [Abrir CV](https://cv.efrainbarillas19.workers.dev/) · [Código](https://github.com/gbarillas-2026256/cv) |
+| **CV Web Interactivo + Verificación de Certificados** | `HTML5` · `CSS3` · `JavaScript` · `PDF Vectorial ATS` | CV bilingüe ES/EN de 1 página Carta con enfoques por rol (General, Backend, Soporte TI), `8` PDFs ATS, enlaces directos de contacto y `12` certificaciones verificables. | [Abrir CV](https://cv-gustavo-barillas.pages.dev/) · [Código](https://github.com/gbarillas-2026256/cv) |
 
 ---
 
